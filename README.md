@@ -649,14 +649,7 @@ Nesse exemplo, o fluxo de execução é:
 3. `busca_binaria()` utiliza a lista ordenada para procurar o valor `1000`.
 
 ```mermaid
-flowchart TD
-    A["Lista original"] --> B["Quick Sort"]
-    B --> C["Lista ordenada"]
-    C --> D["find_major()"]
-    C --> E["busca_binaria()"]
-    D --> F["Resultado: maior elemento"]
-    E --> G["Resultado: busca pelo 1000"]
-```
+[![Architecture diagram of dvd10082010-lgtm/estruturas_data](https://gitdiagram.com/dvd10082010-lgtm/estruturas_data/diagram.png)](https://gitdiagram.com/dvd10082010-lgtm/estruturas_data?utm_source=readme&utm_medium=picture)
 
 ### Vantagens e limitações
 
