@@ -28,7 +28,6 @@ class LinkedList:
         cont = 0
         while  pointer:
             if pointer.data == elem:
-                print(f"valor '{elem}' encontrado no indice : {cont}\n")
                 return cont
             pointer = pointer.next
             cont += 1
@@ -41,7 +40,7 @@ class LinkedList:
             while cont != index:
                 cont +=1
                 if index == cont:
-                    print(f"valor encontrado no indice {index} é '{pointer.data}'")
+                    return index
                     break
                 else:
                     pointer = pointer.next
